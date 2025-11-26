@@ -37,7 +37,7 @@ This project demonstrates several key programming concepts:
 
 ## 👤 Author
 **[Your Name]**
-* LinkedIn: [Your LinkedIn Profile Link]
+* LinkedIn: [ www.linkedin.com/in/yazanaldalati12 ]
 
 ---
 *This project was created for educational purposes to demonstrate proficiency in C# and Windows Forms development.*
