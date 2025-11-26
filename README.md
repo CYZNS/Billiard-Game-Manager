@@ -2,7 +2,7 @@
 
 A C# Windows Forms application designed to streamline the management of billiard tables, track session times, and automate billing calculations.
 
-image.png
+![Game Screenshot](image.png)
 
 ## 📝 Description
 Billiard Hub Manager allows parlor owners to manage up to 8 tables simultaneously. It handles player registration, real-time session tracking, and financial calculations based on customizable hourly rates. The system features an intelligent queue mechanism that automatically assigns the first available table to new players.
